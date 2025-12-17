@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit R&D Proposal - NaCCER Evaluation Portal</title>
+    <meta name="description" content="Submit your R&D proposal for AI-powered evaluation">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="submit.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="container flex items-center justify-between py-4">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                </div>
+                <span class="logo-text">NaCCER<span class="text-primary">.AI</span></span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="index.html#process">Process</a>
+                <a href="index.html#impact">Impact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="login.html" class="nav-link">Login</a>
+                <a href="submit.html" class="btn btn-primary">
+                    Submit Proposal
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html#features">Features</a>
+            <a href="index.html#process">Process</a>
+            <a href="index.html#impact">Impact</a>
+            <hr>
+            <a href="login.html">Login</a>
+            <a href="submit.html" class="btn btn-primary">Submit Proposal</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="submit-page">
+        <div class="container submit-container">
+            <!-- Header -->
+            <div class="submit-header">
+                <h1>Submit R&D Proposal</h1>
+                <p>Upload your research proposal for AI-powered evaluation and expert review.</p>
+            </div>
+
+            <!-- Info Cards -->
+            <div class="info-cards">
+                <div class="info-card">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    <div>
+                        <div class="info-title">Instant Screening</div>
+                        <div class="info-subtitle">AI checks in 48hrs</div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <svg class="emerald" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>
+                    <div>
+                        <div class="info-title">Financial Audit</div>
+                        <div class="info-subtitle">S&T Compliance</div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <svg class="purple" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <div>
+                        <div class="info-title">Expert Panel</div>
+                        <div class="info-subtitle">Domain review</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proposal Form -->
+            <form class="proposal-form" onsubmit="handleSubmit(event)">
+                <h2>Proposal Details</h2>
+
+                <div class="form-grid">
+                    <!-- Proposal Title -->
+                    <div class="form-group full-width">
+                        <label for="title">Proposal Title *</label>
+                        <input type="text" id="title" name="title" required
+                            placeholder="Enter your research proposal title">
+                    </div>
+
+                    <!-- Institution -->
+                    <div class="form-group full-width">
+                        <label for="institution">Institution/Organization *</label>
+                        <input type="text" id="institution" name="institution" required
+                            placeholder="IIT, NIT, CMPDI, etc.">
+                    </div>
+
+                    <!-- PI Name and Email -->
+                    <div class="form-group">
+                        <label for="piName">Principal Investigator *</label>
+                        <input type="text" id="piName" name="piName" required placeholder="Dr. Name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="piEmail">PI Email *</label>
+                        <input type="email" id="piEmail" name="piEmail" required placeholder="email@institution.ac.in">
+                    </div>
+
+                    <!-- Funding Type, Budget, Duration -->
+                    <div class="form-group">
+                        <label for="fundingType">Funding Source *</label>
+                        <select id="fundingType" name="fundingType" required>
+                            <option value="CIL">CIL Funding</option>
+                            <option value="MoC">MoC Funding</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Budget (₹ Lakhs) *</label>
+                        <input type="number" id="budget" name="budget" required placeholder="50" min="1">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="duration">Duration (Months) *</label>
+                        <input type="number" id="duration" name="duration" required placeholder="24" min="1">
+                    </div>
+
+                    <!-- Abstract -->
+                    <div class="form-group full-width">
+                        <label for="abstract">Executive Summary *</label>
+                        <textarea id="abstract" name="abstract" rows="6" required
+                            placeholder="Provide a brief summary of your research objectives, methodology, and expected outcomes..."></textarea>
+                    </div>
+
+                    <!-- File Upload -->
+                    <div class="form-group full-width">
+                        <label for="file">Upload Full Proposal (PDF) *</label>
+                        <div class="file-upload" id="fileUpload" onclick="document.getElementById('file').click()">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <p class="upload-text">Click to upload or drag and drop</p>
+                            <p class="upload-subtext">PDF only, max 10MB</p>
+                            <p class="file-name" id="fileName"></p>
+                        </div>
+                        <input type="file" id="file" name="file" accept=".pdf" required onchange="displayFileName()"
+                            style="display: none;">
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="form-group full-width">
+                        <button type="submit" class="btn btn-primary btn-lg submit-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            Submit for AI Evaluation
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Guidelines -->
+            <div class="guidelines-box">
+                <h3>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    Submission Guidelines
+                </h3>
+                <ul>
+                    <li>Ensure all details match your proposal document</li>
+                    <li>Budget should align with S&T funding guidelines</li>
+                    <li>Include detailed methodology and deliverables in PDF</li>
+                    <li>You will receive a tracking ID via email within 24 hours</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3>NaCCER R&D Portal</h3>
+                <p>Advancing Coal & Energy Research through intelligent evaluation systems. An initiative by Coal India
+                    Limited.</p>
+                <p class="copyright">© 2025 CMPDI / NaCCER. All rights reserved.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Guidelines</a></li>
+                    <li><a href="submit.html">Submit Proposal</a></li>
+                    <li><a href="#">Track Status</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li>NaCCER Division, CMPDI</li>
+                    <li>Kanke Road, Ranchi - 834008</li>
+                    <li>Email: support@naccer-cil.in</li>
+                    <li>Ph: +91-651-223xxxx</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function displayFileName() {
+            const fileInput = document.getElementById('file');
+            const fileName = document.getElementById('fileName');
+            if (fileInput.files.length > 0) {
+                fileName.textContent = `Selected: ${fileInput.files[0].name}`;
+                fileName.style.display = 'block';
+            }
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert('✅ Proposal submitted successfully! You will receive a tracking ID via email within 24 hours.');
+            // Here you would typically send the form data to a backend API
+        }
+    </script>
+</body>
+
+</html>

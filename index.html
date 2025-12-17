@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaCCER R&D Evaluation Portal - AI/ML based Auto Evaluation</title>
+    <meta name="description" content="AI/ML based Auto Evaluation of R&D proposals for Ministry of Coal and Coal India Limited">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.google apis.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="container flex items-center justify-between py-4">
+            <a href="index.html" class="flex items-center gap-2">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                </div>
+                <span class="logo-text">NaCCER<span class="text-primary">.AI</span></span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#process">Process</a>
+                <a href="#impact">Impact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="login.html" class="nav-link">Login</a>
+                <a href="submit.html" class="btn btn-primary">
+                    Submit Proposal
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </a>
+            </div>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#features">Features</a>
+            <a href="#process">Process</a>
+            <a href="#impact">Impact</a>
+            <hr>
+            <a href="login.html">Login</a>
+            <a href="submit.html" class="btn btn-primary">Submit Proposal</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="glow-effect"></div>
+        <div class="container flex flex-col items-center text-center">
+            <div class="badge fade-in">
+                <span class="pulse-dot"></span>
+                <span class="badge-text">Next Gen R&D Evaluation</span>
+            </div>
+
+            <h1 class="hero-title fade-in" style="animation-delay: 0.1s">
+                Accelerating Innovation with <br/>
+                <span class="text-primary">AI-Powered Proposal Scrutiny</span>
+            </h1>
+
+            <p class="hero-subtitle fade-in" style="animation-delay: 0.2s">
+                NaCCER's intelligent platform for automating S&T proposal evaluation. 
+                Enhance transparency, reduce processing time, and fund high-potential research with precision.
+            </p>
+
+            <div class="hero-actions fade-in" style="animation-delay: 0.3s">
+                <a href="submit.html" class="btn btn-primary btn-lg">
+                    Start Submission
+                </a>
+                <a href="#features" class="btn btn-secondary btn-lg">
+                    How it works
+                </a>
+            </div>
+
+            <!-- Feature Cards -->
+            <div class="feature-cards fade-in" style="animation-delay: 0.8s">
+                <div class="feature-card-mini">
+                    <div class="feature-icon blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Instant Scoring</h3>
+                        <p>Automated feasibility analysis</p>
+                    </div>
+                </div>
+                <div class="feature-card-mini">
+                    <div class="feature-icon purple">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Novelty Check</h3>
+                        <p>Database benchmarking</p>
+                    </div>
+                </div>
+                <div class="feature-card-mini">
+                    <div class="feature-icon green">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>Financial Audit</h3>
+                        <p>S&T guideline compliance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem vs Solution -->
+    <section class="problem-solution-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Transforming the Evaluation Workflow</h2>
+                <p>Replacing manual bottlenecks with AI-driven efficiency.</p>
+            </div>
+
+            <div class="comparison-grid">
+                <!-- Current Process -->
+                <div class="comparison-card problem">
+                    <div class="icon-bg">
+                        <svg width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="15" y1="9" x2="9" y2="15"></line>
+                            <line x1="9" y1="9" x2="15" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h3>Traditional Process</h3>
+                    <ul class="comparison-list">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="15" y1="9" x2="9" y2="15"></line>
+                                <line x1="9" y1="9" x2="15" y2="15"></line>
+                            </svg>
+                            <span>Time-intensive manual reading & scrutiny</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="15" y1="9" x2="9" y2="15"></line>
+                                <line x1="9" y1="9" x2="15" y2="15"></line>
+                            </svg>
+                            <span>Subjective bias in feasibility assessment</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="15" y1="9" x2="9" y2="15"></line>
+                                <line x1="9" y1="9" x2="15" y2="15"></line>
+                            </svg>
+                            <span>Manual novelty checks on diverse databases</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="15" y1="9" x2="9" y2="15"></line>
+                                <line x1="9" y1="9" x2="15" y2="15"></line>
+                            </svg>
+                            <span>Slow feedback cycles delaying approvals</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="15" y1="9" x2="9" y2="15"></line>
+                                <line x1="9" y1="9" x2="15" y2="15"></line>
+                            </svg>
+                            <span>Risk of overlooking high-potential proposals</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Expected Solution -->
+                <div class="comparison-card solution">
+                    <div class="icon-bg">
+                        <svg width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <h3>NaCCER AI Solution</h3>
+                    <ul class="comparison-list">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Instant AI Auto-Evaluation & Scoring</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Objective benchmarking against global projects</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Automated Financial & Compliance Audit</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Standardized reporting for Committees</span>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Transparent & accelerated decision making</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Built for Precision</h2>
+                <p>Our AI engine handles the heavy lifting of compliance and verification, allowing experts to focus on the scientific value.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-box blue">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <h3>Smart Novelty Search</h3>
+                    <p>Connects with internal and external research databases to verify if the proposal is unique, preventing duplication of efforts.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box green">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>Financial Auto-Audit</h3>
+                    <p>Automatically validates budget heads (manpower, equipment, contingency) against S&T funding guidelines to flags discrepancies.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box purple">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                            <polyline points="17 6 23 6 23 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Technical Feasibility Scoring</h3>
+                    <p>NLP models analyze the methodology, objectives, and deliverables to assign a technical viability score based on past success metrics.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box orange">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Committee Workflow</h3>
+                    <p>Streamlines the approval chain from NaCCER scrutiny to Apex Committee/R&D Board with auto-generated summary reports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Flow -->
+    <section id="process" class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>From submission to approval — a streamlined, intelligent workflow designed for efficiency and transparency.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                    </div>
+                    <div class="step-number">01</div>
+                    <h3>Submit Proposal</h3>
+                    <p>Researchers upload their R&D proposal using our secure portal with all supporting documents.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </div>
+                    <div class="step-number">02</div>
+                    <h3>AI Screening</h3>
+                    <p>The system performs automated checks: novelty search, financial audit, and technical feasibility scoring.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 20V10"></path>
+                            <path d="M12 20V4"></path>
+                            <path d="M6 20v-6"></path>
+                        </svg>
+                    </div>
+                    <div class="step-number">03</div>
+                    <h3>Expert Review</h3>
+                    <p>Qualified proposals are forwarded to domain experts with AI-generated summary reports for faster review.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <div class="step-number">04</div>
+                    <h3>Approval Decision</h3>
+                    <p>The Apex Committee or R&D Board makes final funding decisions based on comprehensive AI-assisted insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section id="impact" class="impact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Measurable Impact</h2>
+                <p>Real results from India's premier coal research evaluation system.</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue-gradient">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                            <polyline points="17 6 23 6 23 12"></polyline>
+                        </svg>
+                    </div>
+                    <div class="stat-value">80%</div>
+                    <p>Faster Processing</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon purple-gradient">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <div class="stat-value">48hrs</div>
+                    <p>Initial Screening Time</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green-gradient">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-value">95%</div>
+                    <p>Accuracy Score</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange-gradient">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <div class="stat-value">500+</div>
+                    <p>Proposals Evaluated</p>
+                </div>
+            </div>
+
+            <!-- CTA Box -->
+            <div class="cta-box">
+                <h3>Ready to Submit Your Proposal?</h3>
+                <p>Join the future of research evaluation. Submit your R&D proposal and receive AI-powered feedback within 48 hours.</p>
+                <div class="cta-actions">
+                    <a href="submit.html" class="btn btn-primary btn-lg">
+                        Submit Proposal Now
+                    </a>
+                    <a href="#" class="btn btn-secondary btn-lg">
+                        View Guidelines
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-section">
+                <h3>NaCCER R&D Portal</h3>
+                <p>Advancing Coal & Energy Research through intelligent evaluation systems. An initiative by Coal India Limited.</p>
+                <p class="copyright">© 2025 CMPDI / NaCCER. All rights reserved.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Guidelines</a></li>
+                    <li><a href="submit.html">Submit Proposal</a></li>
+                    <li><a href="#">Track Status</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li>NaCCER Division, CMPDI</li>
+                    <li>Kanke Road, Ranchi - 834008</li>
+                    <li>Email: support@naccer-cil.in</li>
+                    <li>Ph: +91-651-223xxxx</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
